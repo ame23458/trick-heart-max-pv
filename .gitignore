@@ -1,0 +1,21 @@
+# 1. 可自动重建的巨量逐帧 PNG 渲染缓存 (~5.76 GB)
+frames/
+
+# 2. 本家版权原片视频（请参考 README 自行准备 BV1ohuu6LEBP）
+source/
+
+# 3. 过程审片临时视频、历史废稿与临时上传区
+review/
+inbox/
+inbox_v5_refs/
+CURRENT_UPLOAD/
+external-kit/
+
+# 4. Python 与系统临时文件
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

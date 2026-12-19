@@ -1,0 +1,60 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei UI,46,&H00E4F4FF,&H000000FF,&H0014142E,&H64000000,-1,0,0,0,100,100,2,0,1,3.2,1.5,5,40,40,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.46,0:00:03.58,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}就用掌心这张平平无奇的卡牌吧
+Dialogue: 0,0:00:03.58,0:00:06.79,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}上演仅此一次的秘密幻术
+Dialogue: 0,0:00:06.79,0:00:08.38,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}你看呀
+Dialogue: 0,0:00:08.38,0:00:10.00,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}悄悄消失了
+Dialogue: 0,0:00:10.00,0:00:13.54,Default,,0,0,0,,{\an5\pos(960,120)\fad(80,80)}今夜也在如星光般的开幕里
+Dialogue: 0,0:00:13.54,0:00:16.38,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}在这本无机关也无秘密的世界中
+Dialogue: 0,0:00:16.38,0:00:19.67,Default,,0,0,0,,{\an5\pos(1150,130)\fad(80,80)}今天能否试着去爱呢
+Dialogue: 0,0:00:19.67,0:00:20.38,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}宛如谎言一般
+Dialogue: 0,0:00:20.38,0:00:22.75,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}却真实无比的时光
+Dialogue: 0,0:00:22.75,0:00:25.88,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}单凭言语无法诉说 痛苦的过往
+Dialogue: 0,0:00:25.88,0:00:29.33,Default,,0,0,0,,{\an5\pos(700,400)\fad(80,80)}唯独这张卡牌\N在一无所有的夜晚
+Dialogue: 0,0:00:29.33,0:00:32.79,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}献上一个宛如魔法咒语般的魔术
+Dialogue: 0,0:00:32.79,0:00:34.42,Default,,0,0,0,,{\an5\pos(870,120)\fad(80,80)}略带一丝寂寞的泪水
+Dialogue: 0,0:00:34.42,0:00:35.92,Default,,0,0,0,,{\an5\pos(870,120)\fad(80,80)}满溢而出的终末感 而你却
+Dialogue: 0,0:00:35.92,0:00:38.75,Default,,0,0,0,,{\an5\pos(940,920)\fad(80,80)}在卡牌的魔法中展露微笑
+Dialogue: 0,0:00:38.75,0:00:40.92,Default,,0,0,0,,{\an5\pos(450,850)\fad(80,80)}本该毫无机关与秘密的
+Dialogue: 0,0:00:40.92,0:00:42.42,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}心灵的碎片
+Dialogue: 0,0:00:42.42,0:00:45.46,Default,,0,0,0,,{\an5\pos(1000,190)\fad(80,80)}踏上追寻的旅途 红心A
+Dialogue: 0,0:00:58.38,0:01:01.12,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}这渺小脆弱的情感容量
+Dialogue: 0,0:01:01.12,0:01:04.29,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}即便一路以来总是不断失败
+Dialogue: 0,0:01:04.29,0:01:06.04,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}直到明天的尽头
+Dialogue: 0,0:01:06.04,0:01:07.96,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}直到能够展颜欢笑为止
+Dialogue: 0,0:01:07.96,0:01:11.17,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}绝不能揭穿这份秘密的机关
+Dialogue: 0,0:01:11.17,0:01:14.00,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}纵使些许痛楚在心头亮起
+Dialogue: 0,0:01:14.00,0:01:17.08,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}也愿与你一同紧紧相拥
+Dialogue: 0,0:01:17.08,0:01:20.42,Default,,0,0,0,,{\an5\pos(960,125)\fad(80,80)}仿佛从指缝悄然溜走般
+Dialogue: 0,0:01:20.42,0:01:25.08,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}无趣的未来就用这场魔术彻底改写\N所以请
+Dialogue: 0,0:01:25.08,0:01:26.71,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}只愿你能露出笑容
+Dialogue: 0,0:01:26.71,0:01:30.38,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}想用绚烂的记忆 拉下帷幕
+Dialogue: 0,0:01:30.38,0:01:31.54,Default,,0,0,0,,{\an5\pos(1460,920)\fad(80,80)}纵然真切地感到煎熬疲惫
+Dialogue: 0,0:01:31.54,0:01:33.12,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}连一直低头走过的过去也
+Dialogue: 0,0:01:33.12,0:01:36.42,Default,,0,0,0,,{\an5\pos(960,330)\fad(80,80)}不再伪装成谎言\N愿能紧紧拥抱并原谅
+Dialogue: 0,0:01:36.42,0:01:38.62,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}本该毫无机关与秘密的
+Dialogue: 0,0:01:38.62,0:01:40.04,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}心灵的碎片
+Dialogue: 0,0:01:40.04,0:01:43.00,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}踏上追寻的旅途 红心A
+Dialogue: 0,0:01:56.04,0:02:02.46,Default,,0,0,0,,{\an5\pos(960,170)\fad(80,80)}缓缓流逝而去 融化进日常之中
+Dialogue: 0,0:02:02.46,0:02:05.12,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}揭开那份能让结局绽放笑容的秘密吧
+Dialogue: 0,0:02:05.12,0:02:08.46,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}直到你再度微笑的那一天
+Dialogue: 0,0:02:08.46,0:02:11.42,Default,,0,0,0,,{\an5\pos(1000,180)\fad(80,80)}紧紧拥抱这如梦似幻的真实时光
+Dialogue: 0,0:02:11.42,0:02:14.96,Default,,0,0,0,,{\an5\pos(1000,180)\fad(80,80)}单凭言语无法诉说 痛苦的过往
+Dialogue: 0,0:02:14.96,0:02:18.38,Default,,0,0,0,,{\an5\pos(960,240)\fad(80,80)}唯独这张卡牌\N在一无所有的夜晚
+Dialogue: 0,0:02:18.38,0:02:21.54,Default,,0,0,0,,{\an5\pos(900,300)\fad(80,80)}献上一个宛如魔法咒语般的魔术
+Dialogue: 0,0:02:21.54,0:02:23.33,Default,,0,0,0,,{\an5\pos(960,180)\fad(80,80)}略带一丝寂寞的泪水
+Dialogue: 0,0:02:23.33,0:02:24.92,Default,,0,0,0,,{\an5\pos(960,180)\fad(80,80)}满溢而出的终末感 而你却
+Dialogue: 0,0:02:24.92,0:02:27.62,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}在卡牌的魔法中展露微笑
+Dialogue: 0,0:02:27.62,0:02:31.25,Default,,0,0,0,,{\an5\pos(960,280)\fad(80,80)}本该毫无机关与秘密的\N心灵的碎片
+Dialogue: 0,0:02:31.25,0:02:34.08,Default,,0,0,0,,{\an5\pos(960,1020)\fad(80,80)}踏上追寻的旅途 红心A

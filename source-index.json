@@ -1,0 +1,19 @@
+{
+  "source_video": "F:\\ai-pv\\max-project\\source\\trick-heart-1080p.mp4",
+  "frames_dir": "F:\\ai-pv\\max-project\\frames\\source",
+  "fps": 24,
+  "frame_count": 3768,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "frames_total_bytes": 1223368935,
+  "shot_count": 78,
+  "overview_sheets": [
+    "F:\\ai-pv\\max-project\\review\\overview-01.jpg",
+    "F:\\ai-pv\\max-project\\review\\overview-02.jpg",
+    "F:\\ai-pv\\max-project\\review\\overview-03.jpg",
+    "F:\\ai-pv\\max-project\\review\\overview-04.jpg",
+    "F:\\ai-pv\\max-project\\review\\overview-05.jpg"
+  ]
+}

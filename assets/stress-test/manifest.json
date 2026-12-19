@@ -1,0 +1,29 @@
+{
+  "stress_test_assets": [
+    {
+      "id": "stress_02424_dizzy",
+      "source_frame": 2424,
+      "file": "F:\\ai-pv\\max-project\\assets\\stress-test\\max_02424_dizzy.png",
+      "sha256": "6265b08f4aa0b9b2266814e6a06de81ccb644c29c869580bbe1274bb4a4ab6b0",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "stress_00648_flannel_clean",
+      "source_frame": 648,
+      "file": "F:\\ai-pv\\max-project\\assets\\stress-test\\max_00648_flannel_clean.png",
+      "sha256": "211218f966e31e98ea84d596a1eb7755eda5de13dfd5cc03bb7d8dedad3c050d",
+      "resolution": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "blue_butterfly_preview": {
+    "file": "F:\\ai-pv\\max-project\\review\\stress-test\\max_00648_blue_butterfly_preview.png",
+    "detected_butterflies": 11
+  },
+  "comparison_sheet": "F:\\ai-pv\\max-project\\review\\stress-test\\stress_test_compare.jpg"
+}

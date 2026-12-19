@@ -1,0 +1,1042 @@
+{
+  "project": "Max Caulfield Trick Heart 2D Fan PV",
+  "target_frames": 3768,
+  "fps": 24,
+  "style_master_flannel": "F:\\ai-pv\\max-project\\assets\\stress-test\\max_00648_flannel_final_clean.png",
+  "style_master_casual": "F:\\ai-pv\\max-project\\assets\\stress-test\\max_00960_casual_final_clean.png",
+  "rules": {
+    "linework": "1.5-2px crisp sharp angular pure-black hand-inked lines with corner overshoots and subtle rushed overlaps (3774. style). ZERO AI smooth polish, ZERO thick marker lines, ZERO pixel-warp boil filters.",
+    "coloring": "100% pure flat solid color fills, zero hair highlights, zero gradients, zero airbrushed blush, stark-black cute round eyes + 4-6 tiny nose freckles + hard pink neck shadow.",
+    "true_ab_rule": "Cross-Pose Anti-Copy Method: for every Frame B redraw, ALWAYS pass original PV Frame B as IMAGE 1 and a DIFFERENT-POSE/COMPOSITION approved Max frame as IMAGE 2 (NEVER pass same-pose Frame A as IMAGE 2, or the model will pixel-copy Frame A!).",
+    "ab_structural_qc": "Mandatory A/B X-Ray Alignment Rule: after generating ANY Frame B, ALWAYS run tools/ab_xray_check.py <A> <B> and inspect the red/cyan overlay via read_file. Verify that cuff/sleeve length, collar height, bracelets, hem length, and shirt icon positions match Frame A within ~5-8px (only hand-drawn ink strokes may boil/jitter, NEVER clothing lengths!). Always specify exact cuff/sleeve anatomical landmarks in Frame B prompts (e.g. mid-forearm rolled cuff with clear bare wrist gap below the two black bracelets).",
+    "butterflies": "Always omit butterflies from generated cels; Python automatically extracts source butterflies frame-by-frame and composites them as 100% pure-flat vintage Blue Morpho (#63C5F2).",
+    "quota_handling": "On HTTP 429 RESOURCE_EXHAUSTED, immediately stop generating for this wave, save all completed assets, build review contact sheet & render any finished phase MP4, update PROGRESS.md and this queue, then schedule the next one-shot timer for (server reset_seconds + 300) seconds with TimerCondition='never'."
+  },
+  "polish_backlog_before_phase7": [
+    {
+      "id": "fix_0850_fawn",
+      "src_frame": 850,
+      "notes": "Replace flying white magic rabbit at 35.4s (frames 849-861) with our caramel chibi mini fawn!"
+    },
+    {
+      "id": "fix_0444_sneakers",
+      "src_frame": 444,
+      "notes": "Replace giant plush slippers on upside-down casual Max feet with flat black-and-white Converse sneakers."
+    },
+    {
+      "id": "fix_0464_sneakers",
+      "src_frame": 464,
+      "notes": "Replace giant plush slippers on kneeling casual Max feet with flat black-and-white Converse sneakers."
+    },
+    {
+      "id": "fix_0960_b_fawn",
+      "src_frame": 966,
+      "notes": "Keep mini fawn lazily lying flat on Max's head matching 00960 A while Max does her closed-eye smile."
+    },
+    {
+      "id": "fix_0210_hand",
+      "src_frame": 210,
+      "notes": "Replace melting-card open hand (frames 193-239) with bare hand + bracelets + brick-red plaid cuff."
+    },
+    {
+      "id": "fix_1075_hand",
+      "src_frame": 1075,
+      "notes": "Replace card-flip hand (frames 1065-1090) with bare hand + bracelets + brick-red plaid cuff."
+    }
+  ],
+  "phases": [
+    {
+      "phase": 1,
+      "name": "S17 蓝蝴蝶高燃副歌真 A/B 终极封神收尾 (26.0s-32.8s)",
+      "frame_range": [
+        624,
+        787
+      ],
+      "deliverable_mp4": "F:\\ai-pv\\max-project\\review\\sample-s17\\max_chorus_s17_true_ab_1080p.mp4",
+      "tasks": [
+        {
+          "id": "max_0624",
+          "src_frame": 624,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "file": "F:\\ai-pv\\max-project\\assets\\chorus-s17\\max_0624.png"
+        },
+        {
+          "id": "max_0632",
+          "src_frame": 632,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "file": "F:\\ai-pv\\max-project\\assets\\chorus-s17\\max_0632.png"
+        },
+        {
+          "id": "max_0648",
+          "src_frame": 648,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "file": "F:\\ai-pv\\max-project\\assets\\chorus-s17\\max_0648.png"
+        },
+        {
+          "id": "max_0648_b",
+          "src_frame": 654,
+          "look": "flannel",
+          "type": "B_crosspose",
+          "ref_override": "F:\\ai-pv\\max-project\\assets\\chorus-s17\\max_0624.png",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\chorus-s17\\max_0648_b.png",
+          "notes": "Cross-pose true Frame-B for 0648 using 00654.png + max_0624.png; then re-render S17 full true A/B MP4.",
+          "file": "F:\\ai-pv\\max-project\\assets\\chorus-s17\\max_0648_b.png"
+        },
+        {
+          "id": "max_0720",
+          "src_frame": 720,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "file": "F:\\ai-pv\\max-project\\assets\\chorus-s17\\max_0720.png"
+        },
+        {
+          "id": "max_0720_b",
+          "src_frame": 722,
+          "look": "flannel",
+          "type": "B_crosspose",
+          "status": "done",
+          "file": "F:\\ai-pv\\max-project\\assets\\chorus-s17\\max_0720_b.png"
+        },
+        {
+          "id": "max_0768",
+          "src_frame": 768,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "file": "F:\\ai-pv\\max-project\\assets\\chorus-s17\\max_0768.png"
+        },
+        {
+          "id": "max_0768_b",
+          "src_frame": 762,
+          "look": "casual",
+          "type": "B_crosspose",
+          "status": "done",
+          "file": "F:\\ai-pv\\max-project\\assets\\chorus-s17\\max_0768_b.png"
+        },
+        {
+          "id": "fix_0648_b_cuff",
+          "src_frame": 654,
+          "look": "flannel",
+          "type": "cuff_align_fix",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\chorus-s17\\max_0648_b.png",
+          "notes": "Lower ONLY the raised right forearm rolled cuff (~50px down to mid-forearm) and bracelets (~40px down) on max_0648_b.png so cuff length matches max_0648.png while preserving all other independent Frame-B boiling linework; verify via ab_xray_check.py and refresh S17 + 0-33s."
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "name": "开场 0s-26s (S01-S16) 含 0s-33s 大联播预览",
+      "frame_range": [
+        0,
+        624
+      ],
+      "deliverable_mp4": "F:\\ai-pv\\max-project\\review\\phases\\phase2_000_033s_compare.mp4",
+      "tasks": [
+        {
+          "id": "max_0096",
+          "src_frame": 96,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_0096.png",
+          "notes": "Casual Max portrait frame in cream panel",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_0096.png"
+        },
+        {
+          "id": "max_0096_b",
+          "src_frame": 102,
+          "look": "casual",
+          "type": "B_crosspose",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_0096_b.png",
+          "notes": "Cross-pose true Frame-B for 0096",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_0096_b.png"
+        },
+        {
+          "id": "max_0264",
+          "src_frame": 264,
+          "look": "dual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_0264.png",
+          "notes": "First dual-Max screen: left standing flannel Max, right seated casual Max",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_0264.png"
+        },
+        {
+          "id": "max_0264_b",
+          "src_frame": 270,
+          "look": "dual",
+          "type": "B_crosspose",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_0264_b.png",
+          "notes": "Cross-pose true Frame-B for 0264",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_0264_b.png"
+        },
+        {
+          "id": "max_0325",
+          "src_frame": 336,
+          "look": "dual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_0325.png",
+          "notes": "Opening panels: top-left smiling flannel Max, bottom-right casual Max (use 0360 for both panels)",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_0325.png"
+        },
+        {
+          "id": "max_0444",
+          "src_frame": 444,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_0444.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_0444.png"
+        },
+        {
+          "id": "max_0449",
+          "src_frame": 449,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_0449.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_0449.png"
+        },
+        {
+          "id": "max_0456",
+          "src_frame": 456,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_0456.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_0456.png"
+        },
+        {
+          "id": "max_0459",
+          "src_frame": 459,
+          "look": "dual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_0459.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_0459.png"
+        },
+        {
+          "id": "max_0464",
+          "src_frame": 464,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_0464.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_0464.png"
+        },
+        {
+          "id": "max_0540",
+          "src_frame": 540,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_0540.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_0540.png"
+        },
+        {
+          "id": "hand_0048",
+          "src_frame": 48,
+          "look": "flannel",
+          "type": "hand_fix",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\hand_0048.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\hand_0048.png",
+          "notes": "Clean bare hand + two black wrist loops + brick-red double-plaid cuff holding blue card (remove rubber-glove crease!)"
+        },
+        {
+          "id": "hand_0415",
+          "src_frame": 415,
+          "look": "dual",
+          "type": "hand_fix",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\hand_0415.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\hand_0415.png",
+          "notes": "Clean bare reaching hands (upper-left flannel plaid cuff + bracelet, lower-right light-gray hoodie sleeve, zero glove creases!)"
+        },
+        {
+          "id": "hand_0560",
+          "src_frame": 560,
+          "look": "flannel",
+          "type": "hand_fix",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\hand_0560.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\hand_0560.png",
+          "notes": "Clean bare left palm tossing coin + brick-red plaid cuff + wrist loops (zero glove crease!)"
+        },
+        {
+          "id": "hand_0600",
+          "src_frame": 600,
+          "look": "flannel",
+          "type": "hand_fix",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\hand_0600.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\hand_0600.png",
+          "notes": "Clean bare right hand catching coin + brick-red plaid cuff (zero glove crease!)"
+        },
+        {
+          "id": "fix_0264_slippers",
+          "src_frame": 264,
+          "look": "dual",
+          "type": "outfit_fix",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_0264.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_0264.png",
+          "notes": "Replace Teto's oversized plush house slipper behind seated casual Max's feet in both 0264 A and 0264 B with Max's normal blue jeans cuffs + regular white socks / simple flat sneakers."
+        }
+      ]
+    },
+    {
+      "phase": 3,
+      "name": "中段前半 33s-58s (S18-S32) 头顶小鹿与拍立得红心A",
+      "frame_range": [
+        787,
+        1401
+      ],
+      "deliverable_mp4": "F:\\ai-pv\\max-project\\review\\phases\\phase3_033_058s_compare.mp4",
+      "tasks": [
+        {
+          "id": "max_0787",
+          "src_frame": 792,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_0787.png",
+          "notes": "Back view casual Max in gray hoodie + short brown bob",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_0787.png"
+        },
+        {
+          "id": "max_0888",
+          "src_frame": 888,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_0888.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_0888.png"
+        },
+        {
+          "id": "max_0888_b",
+          "src_frame": 894,
+          "look": "casual",
+          "type": "B_crosspose",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_0888_b.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_0888_b.png"
+        },
+        {
+          "id": "max_0912",
+          "src_frame": 912,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_0912.png",
+          "notes": "Flannel Max holding chibi mini fawn (replacing rabbit)",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_0912.png"
+        },
+        {
+          "id": "max_0930",
+          "src_frame": 930,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_0930.png",
+          "notes": "Casual Max cradling chibi mini fawn",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_0930.png"
+        },
+        {
+          "id": "max_0939",
+          "src_frame": 939,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_0939.png",
+          "notes": "Casual Max laughing with chibi mini fawn",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_0939.png"
+        },
+        {
+          "id": "max_0948",
+          "src_frame": 948,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_0948.png",
+          "notes": "Casual Max winking as chibi mini fawn flops onto head",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_0948.png"
+        },
+        {
+          "id": "max_0960",
+          "src_frame": 960,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "file": "F:\\ai-pv\\max-project\\assets\\stress-test\\max_00960_casual_final_clean.png"
+        },
+        {
+          "id": "max_0960_b",
+          "src_frame": 966,
+          "look": "casual",
+          "type": "B_crosspose",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_0960_b.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_0960_b.png"
+        },
+        {
+          "id": "max_0984",
+          "src_frame": 984,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_0984.png",
+          "notes": "Close-up of chibi mini fawn resting on Max's brown hair crown",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_0984.png"
+        },
+        {
+          "id": "max_1056",
+          "src_frame": 1056,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_1056.png",
+          "notes": "Bare hand + flannel sleeve holding Polaroid-framed Ace of Hearts",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_1056.png"
+        },
+        {
+          "id": "max_1104",
+          "src_frame": 1104,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_1104.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_1104.png"
+        },
+        {
+          "id": "max_1140",
+          "src_frame": 1140,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_1140.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_1140.png"
+        },
+        {
+          "id": "max_1158",
+          "src_frame": 1158,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_1158.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_1158.png"
+        },
+        {
+          "id": "max_1188",
+          "src_frame": 1188,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_1188.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_1188.png"
+        },
+        {
+          "id": "max_1209",
+          "src_frame": 1209,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_1209.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_1209.png"
+        },
+        {
+          "id": "max_1224",
+          "src_frame": 1224,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_1224.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_1224.png"
+        },
+        {
+          "id": "max_1260",
+          "src_frame": 1260,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_1260.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_1260.png"
+        },
+        {
+          "id": "max_1319",
+          "src_frame": 1319,
+          "look": "dual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_1319.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_1319.png"
+        }
+      ]
+    },
+    {
+      "phase": 4,
+      "name": "中段后半 58s-91s (S33-S47) 纸杯电话与双人分屏",
+      "frame_range": [
+        1401,
+        2197
+      ],
+      "deliverable_mp4": "F:\\ai-pv\\max-project\\review\\phases\\phase4_058_091s_compare.mp4",
+      "tasks": [
+        {
+          "id": "max_1440",
+          "src_frame": 1440,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_1440.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_1440.png",
+          "notes": "Casual Max speaking into yellow paper cup phone"
+        },
+        {
+          "id": "max_1440_b",
+          "src_frame": 1446,
+          "look": "casual",
+          "type": "B_crosspose",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_1440_b.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_1440_b.png"
+        },
+        {
+          "id": "max_1512",
+          "src_frame": 1512,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_1512.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_1512.png",
+          "notes": "Flannel Max holding yellow paper cup phone (bare hands)"
+        },
+        {
+          "id": "max_1512_b",
+          "src_frame": 1518,
+          "look": "flannel",
+          "type": "B_crosspose",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_1512_b.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_1512_b.png"
+        },
+        {
+          "id": "max_1548",
+          "src_frame": 1548,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_1548.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_1548.png"
+        },
+        {
+          "id": "max_1608",
+          "src_frame": 1608,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_1608.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_1608.png"
+        },
+        {
+          "id": "max_1680",
+          "src_frame": 1680,
+          "look": "dual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_1680.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_1680.png",
+          "notes": "Dual Max standing with dog"
+        },
+        {
+          "id": "max_1680_b",
+          "src_frame": 1686,
+          "look": "dual",
+          "type": "B_crosspose",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_1680_b.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_1680_b.png"
+        },
+        {
+          "id": "max_1728",
+          "src_frame": 1728,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_1728.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_1728.png"
+        },
+        {
+          "id": "max_1752",
+          "src_frame": 1752,
+          "look": "dual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_1752.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_1752.png"
+        },
+        {
+          "id": "max_1944",
+          "src_frame": 1944,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_1944.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_1944.png"
+        },
+        {
+          "id": "max_1944_b",
+          "src_frame": 1950,
+          "look": "flannel",
+          "type": "B_crosspose",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_1944_b.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_1944_b.png"
+        },
+        {
+          "id": "max_2016",
+          "src_frame": 2016,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_2016.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_2016.png"
+        },
+        {
+          "id": "max_2090",
+          "src_frame": 2090,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_2090.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_2090.png"
+        },
+        {
+          "id": "max_2090_b",
+          "src_frame": 2096,
+          "look": "casual",
+          "type": "B_crosspose",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_2090_b.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_2090_b.png"
+        },
+        {
+          "id": "max_2145",
+          "src_frame": 2145,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_2145.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_2145.png"
+        }
+      ]
+    },
+    {
+      "phase": 5,
+      "name": "高难段 91s-116s (S48-S56) 变花、蚊香眼与 13 秒杂耍全套姿态",
+      "frame_range": [
+        2197,
+        2785
+      ],
+      "deliverable_mp4": "F:\\ai-pv\\max-project\\review\\phases\\phase5_091_116s_compare.mp4",
+      "tasks": [
+        {
+          "id": "max_2200",
+          "src_frame": 2200,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_2200.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_2200.png"
+        },
+        {
+          "id": "max_2225",
+          "src_frame": 2225,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_2225.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_2225.png"
+        },
+        {
+          "id": "max_2328",
+          "src_frame": 2328,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_2328.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_2328.png"
+        },
+        {
+          "id": "max_2328_b",
+          "src_frame": 2334,
+          "look": "flannel",
+          "type": "B_crosspose",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_2328_b.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_2328_b.png"
+        },
+        {
+          "id": "max_2388",
+          "src_frame": 2388,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_2388.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_2388.png"
+        },
+        {
+          "id": "max_2424",
+          "src_frame": 2424,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "file": "F:\\ai-pv\\max-project\\assets\\stress-test\\max_02424_dizzy.png"
+        },
+        {
+          "id": "max_2448",
+          "src_frame": 2448,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_2448.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_2448.png"
+        },
+        {
+          "id": "juggle_2472",
+          "src_frame": 2472,
+          "look": "flannel",
+          "type": "juggle",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2472.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2472.png"
+        },
+        {
+          "id": "juggle_2478",
+          "src_frame": 2478,
+          "look": "flannel",
+          "type": "juggle",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2478.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2478.png"
+        },
+        {
+          "id": "juggle_2484",
+          "src_frame": 2484,
+          "look": "flannel",
+          "type": "juggle",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2484.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2484.png"
+        },
+        {
+          "id": "juggle_2487",
+          "src_frame": 2487,
+          "look": "flannel",
+          "type": "juggle",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2487.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2487.png"
+        },
+        {
+          "id": "juggle_2490",
+          "src_frame": 2490,
+          "look": "flannel",
+          "type": "juggle",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2490.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2490.png"
+        },
+        {
+          "id": "juggle_2496",
+          "src_frame": 2496,
+          "look": "flannel",
+          "type": "juggle",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2496.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2496.png"
+        },
+        {
+          "id": "juggle_2502",
+          "src_frame": 2502,
+          "look": "flannel",
+          "type": "juggle",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2502.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2502.png"
+        },
+        {
+          "id": "juggle_2508",
+          "src_frame": 2508,
+          "look": "flannel",
+          "type": "juggle",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2508.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2508.png"
+        },
+        {
+          "id": "juggle_2514",
+          "src_frame": 2514,
+          "look": "flannel",
+          "type": "juggle",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2514.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2514.png"
+        },
+        {
+          "id": "juggle_2517",
+          "src_frame": 2517,
+          "look": "flannel",
+          "type": "juggle",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2517.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2517.png"
+        },
+        {
+          "id": "juggle_2520",
+          "src_frame": 2520,
+          "look": "flannel",
+          "type": "juggle",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2520.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2520.png"
+        },
+        {
+          "id": "juggle_2523",
+          "src_frame": 2523,
+          "look": "flannel",
+          "type": "juggle",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2523.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2523.png"
+        },
+        {
+          "id": "juggle_2600",
+          "src_frame": 2600,
+          "look": "flannel",
+          "type": "juggle",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2600.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\juggle\\juggle_2600.png"
+        }
+      ]
+    },
+    {
+      "phase": 6,
+      "name": "尾声高潮 116s-157s (S57-S78) 沙发打瞌睡、苏醒、全员奔跑与拍立得挂饰结尾",
+      "frame_range": [
+        2785,
+        3768
+      ],
+      "deliverable_mp4": "F:\\ai-pv\\max-project\\review\\phases\\phase6_116_157s_compare.mp4",
+      "tasks": [
+        {
+          "id": "max_2880",
+          "src_frame": 2880,
+          "look": "dual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_2880.png",
+          "notes": "Dual Max sleeping side by side on sofa",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_2880.png"
+        },
+        {
+          "id": "max_2880_b",
+          "src_frame": 2886,
+          "look": "dual",
+          "type": "B_crosspose",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_2880_b.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_2880_b.png"
+        },
+        {
+          "id": "max_2939",
+          "src_frame": 2952,
+          "look": "flannel",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_2939.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_2939.png"
+        },
+        {
+          "id": "max_2976",
+          "src_frame": 2976,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_2976.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_2976.png"
+        },
+        {
+          "id": "max_3120",
+          "src_frame": 3120,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_3120.png",
+          "notes": "Single casual Max sleeping on sofa with blue butterflies",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_3120.png"
+        },
+        {
+          "id": "max_3120_b",
+          "src_frame": 3126,
+          "look": "casual",
+          "type": "B_crosspose",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_3120_b.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_3120_b.png"
+        },
+        {
+          "id": "max_3305",
+          "src_frame": 3312,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_3305.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_3305.png"
+        },
+        {
+          "id": "max_3321",
+          "src_frame": 3321,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_3321.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_3321.png"
+        },
+        {
+          "id": "max_3330",
+          "src_frame": 3330,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_3330.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_3330.png"
+        },
+        {
+          "id": "max_3338",
+          "src_frame": 3338,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_3338.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_3338.png"
+        },
+        {
+          "id": "max_3360_awake",
+          "src_frame": 3360,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_3360_awake.png",
+          "notes": "Casual Max waking up on sofa",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_3360_awake.png"
+        },
+        {
+          "id": "max_3408",
+          "src_frame": 3408,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_3408.png",
+          "notes": "Moving vertical portrait frame",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_3408.png"
+        },
+        {
+          "id": "max_3516",
+          "src_frame": 3528,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_3516.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_3516.png"
+        },
+        {
+          "id": "max_3550",
+          "src_frame": 3552,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_3550.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_3550.png"
+        },
+        {
+          "id": "max_3588",
+          "src_frame": 3600,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_3588.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_3588.png"
+        },
+        {
+          "id": "max_3640",
+          "src_frame": 3648,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_3640.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_3640.png"
+        },
+        {
+          "id": "max_3675",
+          "src_frame": 3672,
+          "look": "casual",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_3675.png",
+          "notes": "Grand finale running group shot with chibi mini fawn & Blue Morpho butterflies",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_3675.png"
+        },
+        {
+          "id": "max_3675_b",
+          "src_frame": 3678,
+          "look": "casual",
+          "type": "B_crosspose",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_3675_b.png",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_3675_b.png"
+        },
+        {
+          "id": "max_3720",
+          "src_frame": 3720,
+          "look": "prop",
+          "type": "A",
+          "status": "done",
+          "out": "F:\\ai-pv\\max-project\\assets\\full\\max_3720.png",
+          "notes": "Ending Polaroid Ace of Hearts bag tag + Blue Morpho butterflies",
+          "file": "F:\\ai-pv\\max-project\\assets\\full\\max_3720.png"
+        }
+      ]
+    },
+    {
+      "phase": 7,
+      "name": "全片 3,768 帧大合龙：纯净版 + 47条中文字幕版 + 左右对比版 1080p 24fps",
+      "frame_range": [
+        0,
+        3768
+      ],
+      "deliverable_mp4": "F:\\ai-pv\\max-project\\deliverables\\max_trick_heart_full_1080p_zh.mp4",
+      "tasks": [
+        {
+          "id": "full_composite_and_verify",
+          "type": "composite",
+          "status": "pending",
+          "notes": "Composite all 3,768 frames, burn 47 Chinese subtitles, render clean + zh + side-by-side MP4s, verify exact 3768 frames & 48kHz audio with ffprobe."
+        }
+      ]
+    }
+  ]
+}
